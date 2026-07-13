@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+*.csv
+*.pkl
+*.pickle
+*.mp4
+*.avi
+outputs/

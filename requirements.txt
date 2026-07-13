@@ -1,0 +1,10 @@
+gdown
+matplotlib
+mediapipe
+moviepy
+numpy
+opencv-python
+pandas
+scikit-learn
+seaborn
+tqdm
